@@ -4,7 +4,7 @@
 
 FLAGFALL is a two-player hidden-rank strategy game. Each side deploys 40 numbered pieces face-down, plus bombs and a flag. Pieces are revealed only when they fight. Play against the computer at three difficulty levels, or pass one device between two players.
 
-### ▶ [Play it in your browser](https://kybamboo.github.io/Flagfall/)
+### ▶ [Play it in your browser](https://kybamboo.github.io/FLAGFALL/)
 
 ![Battle in progress](screenshots/battle.png)
 
